@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Temp files
+*~
+*.tmp
+~$*.docx
+~$*.doc

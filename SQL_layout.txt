@@ -1,0 +1,1101 @@
+v ,
+   
+
+v 
+
+    n ""
+    n 
+
+       
+v 
+
+    n 
+
+          l
+          l 
+          l 
+
+                  Ø 
+                  Ø 
+                  Ø 
+
+    n 
+    n 
+    n 
+v 
+
+    n 
+    n 
+
+         l 
+    n 
+v 
+
+    n 
+
+          l 
+
+    n 
+
+          l 
+
+    n 
+
+          l 5
+          l 
+v 
+
+      n 
+      n ISBL
+
+v 
+
+      n 
+              l 
+              l APLHA, QUEL
+
+      n 
+              l 
+              l QBE
+
+v 
+
+      n SQLStructured Query Language
+     
+
+ SQL
+
+Teacher  Emaillzhe@ujs.edu.cn
+      SQL
+
+3.1 SQL
+3.2 
+3.3 
+3.4 
+3.5 
+3.6 
+
+         3.1 SQL
+
+vSQLStructured Query Language
+
+        
+
+v SQL
+
+       
+
+         3.1 SQL
+
+3.1.1 SQL 
+3.1.2 SQL
+3.1.3 SQL
+3.1.1 SQL 
+
+                                           
+                     SQL/86                1986.10
+                                           1989
+                     SQL/89FIPS 127-1 120  1992
+                                           1999
+                     SQL/92      622       2003
+                                           2008
+                     SQL99SQL 3  1700      2011
+
+·(Raymond F. Boyce)  SQL2003     3600      2016
+
+                     SQL2008     3777
+                     SQL2011     3817
+
+                     SQL2016     4035
+
+                        SQL,
+                           .
+
+·(Donald D. Chamberlin)
+         3.1.1 SQL 
+
+n SQL 86SQL 89
+n SQL 92SQL 99SQL 92SQL
+
+   SQL
+n SQL 99SQLSQLSQLSQL
+
+   SQLSQL
+n SQL201612XMLWindowTRUNCATE
+
+   JSONJavaScript Object Notation
+n SQL:2019SQL
+
+   
+
+ SQL,
+     .
+         3.1 SQL
+
+3.1.1 SQL 
+3.1.2 SQL
+3.1.3 SQL
+         3.1.2 SQL
+
+n DDLDML
+   DCL
+
+n 
+
+      l 
+      l 
+      l 
+      l 
+      l 
+
+n 
+   
+
+n 
+             3.1.2 SQL
+
+v 
+
+         n ""
+         n SQL""
+         n SQL
+             3.1.2 SQL
+
+v 
+
+     n 
+     n SQL
+
+                 
+                 
+             3.1 SQL
+
+v 
+
+            n SQL
+
+                        
+
+            n SQL
+
+                        SQLCC++Java
+            3.1 SQL
+
+v 
+
+              n SQL9
+         3.1 SQL
+
+3.1.1 SQL 
+3.1.2 SQL
+3.1.3 SQL
+     3.1.3 SQL
+
+SQL
+
+                           SQL
+
+   1     2                      
+
+1  2  3                         4  
+
+   1                            2 
+          3.1.3 SQL
+
+v 
+
+    n 
+    n 
+    n 
+    n 
+             3.1.3 SQL
+
+v 
+
+    n 
+    n 
+    n 
+    n 
+            3.1.3 SQL
+
+v 
+
+    n 
+    n 
+    n 
+      SQL
+
+3.1 SQL
+3.2 
+3.3 
+3.4 
+3.5 
+3.6 
+
+              3.2 
+
+    ,,,
+,,,SQL(
+DDL, Data Definition Language ) :
+
+    n (SQL Server  database )
+    n 
+    n  (SQL)
+  3.2 
+
+                   
+                                   
+
+                       
+
+v 
+
+      n (RDBMS)Instance
+      n 
+      n 
+             3.3 
+
+
+
+                                                            1.15 
+          3.3 
+
+   
+ SQL Server
+ Oracle
+ DB2
+......
+
+        SQL ServerSQL Server
+
+
+        OracleOracle
+Oracle
+
+
+        DB2IBMWeb 
+
+        3.2 
+
+3.2.1 
+3.2.2 
+3.2.3 
+             3.2.1 
+
+1. ()
+
+             <><><>
+
+    [3.2] CREATE SCHEMA AUTHORIZATION WANG;
+             3.2 
+
+1. ()
+
+          v ()
+          v 
+
+          v CREATE SCHEMACREATE TABLECREATE VIEWGRANT
+              
+             3.2 
+
+1. ()
+              3.2 
+
+2. ()
+
+                                (database) <> <CASCADE|RESTRICT>
+          nCASCADE
+
+          nRESTRICT
+              3.2 
+
+2. ()
+
+                                   TEST
+        3.2 
+
+3.2.1 
+3.2.2 
+3.2.3 
+3.2.4 
+             3.2.2 
+
+1.
+
+                 CREATE TABLE <>
+                  (
+
+                                                     )
+
+                    <>
+                    <>
+                    <>
+                    <>
+                    
+
+                      
+             3.2.2 
+
+1.
+
+          v 
+
+                                        
+             3.2.2 
+
+1.----Student
+
+              
+
+PRIMARY KEY,
+
+/* ,Sno*/
+
+UNIQUE,         /* Sname*/
+
+                     UNIQUE
+                       
+             3.2.2 
+
+1.----Course
+
+                                                                                           
+
+                                                                                Cpno
+                                                                                Course
+                                                                                Cno
+             3.2.2 
+
+1.----SC
+
+ CREATE TABLE SC   /**/
+(Sno CHAR(8),
+Cno CHAR(5),
+Grade SMALLINT,
+
+Semester CHAR(5),  /**/
+
+  Teachingclass CHAR(8), /**/
+  PRIMARY KEY (Sno,Cno),
+
+             /**/
+  FOREIGN KEY (Sno) REFERENCES Student(Sno),
+
+                        /*SnoStudent */
+  FOREIGN KEY (Cno) REFERENCES Course(Cno)
+
+                       /*CnoCourse*/
+);
+             3.2.2 
+
+2.
+
+          v SQL
+          v 
+
+          v 
+               n 
+               n 
+    3.3.2 
+
+2.                                      
+
+    CHAR(n),CHARACTER(n)             n
+    VARCHAR(n), CHARACTERVARYING(n)  n
+
+    CLOB                             
+    BLOB                             
+    INTINTEGER                       4[-21474836482147483647]
+    SMALLINT                         2[-3276832767]
+    BIGINT                           8[-2^632^63-1]
+    NUMERIC(pd)                      pd
+    DECIMAL(p, d), DEC(p, d)         NUMERIC
+    REAL                             
+    DOUBLE PRECISION                 
+    FLOAT(n)                         n
+    BOOLEAN                          
+    DATE                             YYYY-MM-DD
+    TIME                             HH:MM:SS
+    TIMESTAMP                        
+    INTERVAL                         
+             3.2.2 
+
+3.()
+
+            v 
+            v (SQL Server )
+
+S-C-SC                       S-C-SC
+ S-C-SC
+ S-C-SC
+             3.2.2 
+
+3.()
+
+        v 
+            
+
+        v 
+            
+
+        v 
+             3.2.2 
+
+3.()
+
+            v 
+                 SET SEARCH_PATH TO "S-C-SC", PUBLIC;
+                 Create table Student(......);
+   3.2.2 
+
+4.
+
+ALTER TABLE <>
+
+[ ADD[COLUMN] <> <> [  ] ]
+[ ADD <>]
+
+[  [ COLUMN ] <> [          ]]
+
+[   <>[                         ]]
+
+[ RENAME COLUMN <> TO <> ]
+
+[ALTER COLUMN <><> ] ;
+             3.2.2 
+
+4.
+
+          n <>
+          n ADD
+
+                                       
+                 CASCADE
+                 RESTRICT
+
+                   
+                                              
+
+          n RENAME COLUMN
+          n ALTER COLUMN
+             3.2.2 
+
+4.
+
+                                                 ADD
+             
+             3.2.2 
+
+4.
+
+                    ALTER TABLE Course ADD UNIQUE(Cname);
+3.2.2 
+
+5.
+
+DROP TABLE <>RESTRICT|  ;
+
+v RESTRICT
+
+    
+             3.2.2 
+
+5.
+             3.2.2 
+
+5.
+             3.2.2 
+
+5.
+
+       [3.12]CASCADE
+  3.3.2 
+
+5.
+
+DROP TABLESQL2011  3RDBMS
+
+     SQL201 Kingbase Oracle 12c     MS SQL
+                                     Server
+                  1     ES            2012
+
+ 
+
+                  RC R      C    C
+
+1                                   
+
+2                 × ×                 
+                                    
+                                
+                                      
+3 DEFAULTPRIMARY                 
+                                     ×
+  KEYCHECK                            
+                                      
+  NOT NULL                          
+
+4 FOREIGN KEY     × ×  × 
+
+5 TRIGGER         × ×            
+
+6                 ×              
+
+                        
+
+RRESTRICT , CCASCADE
+'×'''`'
+        3.2 
+
+3.2.1 
+3.2.2 
+3.2.3 
+3.2.4 
+       3.2.3 
+
+v 
+v 
+
+v 
+             3.2.3 
+
+
+
+         v 
+
+         v 
+
+         v 
+             3.2.3 
+
+1. 
+
+           v 
+
+                   n <>
+                   n 
+                   n <>ASCDESC
+
+                      ASC
+                   n UNIQUE
+                   n CLUSTER
+
+                       
+             3.2.3 
+
+1. 
+             3.2.3 
+
+2. 
+
+           v ALTER INDEX <> RENAME TO <>
+             3.2.3 
+
+2. 
+
+            v DROP INDEX <>;
+        3.2 
+
+3.2.1 
+3.2.2 
+3.2.3 
+3.2.4 
+           3.2.4 
+
+v 
+
+      n 
+      n 
+      n 
+      n 
+      n 
+      n 
+
+v SQL
+    
+
+v 
+    
+      SQL
+
+3.1 SQL
+3.2 
+3.3 
+3.4 
+3.5 
+3.6 
+
+          3.3 
+
+v SQL9
+            3.3 
+
+v 
+      3.3 
+
+n SELECT
+n FROM
+n WHERE
+nGROUP BY
+
+  
+n HAVING
+nORDER BY
+n LIMIT:SELECT<1>
+
+  OFFSET <2><1><2>
+     3.3 
+
+3.3.1 
+3.3.2 
+3.3.3 
+3.3.4 
+3.3.5
+        3.3.1 
+
+v 
+
+     1.
+     2.
+     3.ORDER BY
+     4.
+     5.GROUP BY
+     6.LIMIT
+              3.3.1 
+
+1.
+
+       v 
+
+                                                                         
+              3.3.1 
+
+1.
+
+         v 
+
+                  n 
+
+                           l SELECT
+
+               * l <>
+
+                     SELECT Sno,Sname,Ssex,Sbirthdate,Smajor
+                     FROM Student;
+                       
+              3.3.1 
+
+1.
+
+    v 
+
+      n SELECT<>
+                                                    
+
+Sname  
+ 
+        21
+        22
+        20
+        21
+        20
+        21
+        20
+
+              3.3.1 
+
+1.
+
+    v 
+
+Sname  Date of Birth  Sbirthdate                 Smajor
+       Date of Birth   2000-3-8   
+       Date of Birth   1999-9-1   
+       Date of Birth   2001-8-1   
+       Date of Birth   2000-1-8   
+       Date of Birth  2001-11-1   
+       Date of Birth  2000-6-12   
+       Date of Birth  2001-12-7   
+
+
+        3.3.1 
+
+v 
+
+     1.
+     2.
+     3.ORDER BY
+     4.
+     5.GROUP BY
+     6.LIMIT
+             3.3.1 
+
+2. 
+
+    (1) 
+
+         DISTINCTALL
+
+                        SELECT Sno FROM SC;
+           SELECT ALL Sno FROM SC;
+             3.3.1 
+
+2. 
+
+    (1) 
+
+       v DISTINCT
+
+SELECT DISTINCT Sno
+FROM SC;
+
+                        Sno
+                     20180001
+                     20180002
+                     20180003
+                     20180004
+                     20180005
+  3.3.1 
+
+2. 
+
+        2
+
+  3.5 
+
+                        
+
+  =, >, <, >=, <=, !=, <>, !>, !<; NOT+
+  BETWEEN AND, NOT BETWEEN AND
+
+  IN, NOT IN
+
+  LIKE, NOT LIKE
+
+  IS NULL, IS NOT NULL
+
+AND, OR, NOT
+             3.3.1 
+
+2. 
+
+    2
+
+               
+
+                                  SELECT DISTINCT Sno;
+                                  FROM SC
+                                  WHERE Grade<60;
+             3.3.1 
+
+2. 
+
+    2
+
+               
+
+         v : BETWEEN ... AND ...
+                       NOT BETWEEN ... AND ...
+             3.3.1 
+
+2. 
+
+    2
+
+               
+                    IN <>, NOT IN <>
+             3.3.1 
+
+2. 
+
+    2
+
+               
+                v  [NOT] LIKE `<>' [ESCAPE ` <>']
+
+                       n %  0
+                            l a%bab
+
+                       n _  
+                            l a_bab3
+             3.3.1 
+
+2. 
+
+    2
+
+               
+
+                     n 
+
+                                 SELECT *
+                                 FROM Student
+                                 WHERE Sno LIKE '20180003';
+
+                         
+
+                            SELECT *
+                             FROM Student
+                             WHERE Sno = '20180003';
+             3.3.1 
+
+2. 
+
+    2
+
+               
+
+                  n 
+
+SELECT Sno,Sname         /**/
+FROM Student
+WHERE Sno LIKE '2018%';
+             3.3.1 
+
+2. 
+
+    2
+
+               
+
+                  n 
+
+                        SELECT Cname,Cno
+                        FROM Course
+                        WHERE Cno LIKE `81_ _6';
+
+                                                                       /* 5 */
+
+                        SELECT Sname, Sno, Ssex
+                           FROM Student
+                           WHERE Sname NOT LIKE '%';
+             3.3.1 
+
+2. 
+
+    2
+
+               
+
+                   n 
+
+                           SELECT CnoCcredit
+                              FROM Course
+                              WHERE Cname LIKE 'DB\_Design' ESCAPE '\ ` ;
+
+                          SELECT *
+                          FROM Course
+                          WHERE Cname LIKE 'DB_%i__' ESCAPE '';
+
+                    nESCAPE '' " " 
+                    n__
+                    ni_ 
+             3.3.1 
+
+2. 
+
+    2
+
+               
+
+            v IS NULL  IS NOT NULL
+
+                     SELECT SnoCno
+                     FROM SC
+                     WHERE Grade IS NOT NULL;
+             3.3.1                           >=2000;
+
+2. 
+
+    2
+
+              
+
+                vAND OR
+                      n ANDOR 
+
+           SELECT Sno,Sname,Ssex
+           FROM Student
+           WHERE Smajor='' AND
+
+              SELECT Sname,Ssex
+              FROM Student
+              WHERE Smajor='' OR Smajor='';
+        3.3.1 
+
+v 
+
+     1.
+     2.
+     3.ORDER BY
+     4.
+     5.GROUP BY
+     6.LIMIT
+             3.3.1 
+
+3.ORDER BY
+
+      v ORDER BY
+
+              n 
+              n ASC;DESC;
+
+      v 
+             3.3.1 
+
+3.ORDER BY
+
+SELECT *                  /*DESC*/
+FROM SC
+ORDER BY Cno,grade DESC;
+        3.3.1 
+
+v 
+
+     1.
+     2.
+     3.ORDER BY
+     4.
+     5.GROUP BY
+     6.LIMIT
+             3.3.1 
+
+4. 
+
+                   n 
+
+n 
+
+n   
+
+n   
+
+n 
+             3.3.1 
+
+4. 
+
+                              SELECT COUNT(DISTINCT Sno)
+                                  FROM SC;
+
+                              SELECT AVG(Grade)
+                                     FROM SC
+                                     WHERE Cno= ` 81001 ';
+             3.3.1 
+
+4. 
+
+                                    SELECT MAX(Grade)
+                                     FROM SC
+                                     WHERE Cno='81001';
+
+  SELECT SUM(Ccredit)
+  FROM SC,Course
+  WHERE Sno='20180003' AND SC.Cno=Course.Cno;
+
+  
+   SELECTGROUP BY HAVING
+        3.3.1 
+
+v 
+
+     1.
+     2.
+     3.ORDER BY
+     4.
+     5.GROUP BY
+      6.LIMIT
+             3.3.1 
+
+5. GROUP BY
+
+    v GROUP BY
+
+           
+
+             n 
+             n 
+             n 
+             3.3.1 
+
+5. GROUP BY
+
+SELECT CnoCOUNT(Sno)
+    FROM SC
+    GROUP BY Cno;
+
+                     Cno    COUNT(Sno)
+                                   42
+                     81001         44
+                                   44
+                     81002         33
+                                   48
+                     81003         45
+                                   48
+                     81004         39
+
+                     81005
+
+                     81006
+
+                     81007
+
+                     81008
+             3.3.1 
+
+5. GROUP BY
+
+SELECT Sno              /*20192*/
+FROM SC                 /*GROUP BYSno*/
+WHERE Semester='20192'
+GROUP BY Sno            /* COUNT */
+HAVING COUNT(*) >10;
+             3.3.1 
+
+5. GROUP BY
+
+                    SELECT Sno,AVG(Grade)
+                    FROM SC
+                    GROUP BY Sno
+                    HAVING AVG(Grade)>=90;
+     
+
+                   SELECT Sno,AVG(Grade)
+                   FROM SC
+                   WHERE AVG(Grade)>=90
+                   GROUP BY Sno;
+             3.3.1 
+
+5. GROUP BY
+
+     v HAVINGWHERE
+
+                                           
+                                 
+             3.3.1 
+
+6.LIMIT
+
+         LIMITSELECT
+         LIMIT <1>[ OFFSET <2>];
+             3.3.1 
+
+6.LIMIT
+
+SELECT Sno
+
+FROM SC,Course
+
+WHERE Course.Cname=''
+
+AND SC.Cno=Course.Cno
+
+ORDER BY GRADE DESC
+
+LIMIT 10;       /*10*/
+             3.3.1 
+
+6.LIMIT
+
+                                                                         /*52*/
+
